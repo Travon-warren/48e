@@ -5,6 +5,8 @@
     place-items: center;
     padding: 4rem 1.5rem;
 
+    background-image: radial-gradient(rgba(128, 128, 128, 0.3) 30%, rgba(255, 233, 22, 0.4), transparent 80%), linear-gradient(135deg, #6a5af9 0%, #b65ef1 45%, #ffcccc 100%);
+
 
 }
 

@@ -16,6 +16,11 @@ body {
     display: grid;
     place-items: center;
     padding: 4rem 1.5rem;
+
+    background-image: radial-gradient(rgba(128, 128, 128, 0.3) 30%, rgba(255, 233, 22, 0.4), transparent 80%),
+    linear-gradient(135deg, #6a5af9 0%, #b65ef1 45%, #ffcccc 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .hero__content {
@@ -45,6 +50,7 @@ body {
     color: #5a32ea;
     font-weight: 700;
     text-decoration: none;
+    box-shadow: 0 6px 140px rgba(128, 128, 128, 0.12);
 }
 
 .btn:hover {
@@ -65,7 +71,12 @@ body {
     padding: 1.25rem;
     border-radius: 16px;
     color: white;
+    background-image: radial-gradient(80% 80% at 20% 10%, rgba(255, 255, 255, 0.18), transparent 60%),
+    linear-gradient(135deg, #6a5af9 , #b65ef1 );
+    transform: translateY(0);
+    transition: transform 25ms ease-in-out;
 }
 
 .card:hover {
+    transform: translateY(-6px);
 }
